@@ -1,0 +1,37 @@
+"use strict";
+/* v4.22 teaching enrichment. Original book text is separate; these are supplementary learning cards. */
+(()=>{
+COURSE_DATA.cards.push({"id": "v422-u1-nouns-1", "lesson": "nouns", "front": "jealousy", "back": "celos / envidia; sustantivo de jealous", "example": "Her jealousy of the winner was misplaced.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-nouns-2", "lesson": "nouns", "front": "abilities", "back": "capacidades; plural de ability", "example": "Natural abilities require sustained practice.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-nouns-3", "lesson": "nouns", "front": "in pursuit of", "back": "en busca de / persiguiendo", "example": "She worked relentlessly in pursuit of her goals.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-nouns-4", "lesson": "nouns", "front": "childhood", "back": "infancia; child + -hood", "example": "Many athletes sacrifice a normal childhood.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-nouns-5", "lesson": "nouns", "front": "for pleasure", "back": "por placer", "example": "I used to run purely for pleasure.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-nouns-6", "lesson": "nouns", "front": "relentlessly", "back": "sin descanso, incansablemente", "example": "He trained relentlessly before the competition.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-nouns-7", "lesson": "nouns", "front": "exhaustion", "back": "agotamiento físico o mental", "example": "Physical exhaustion can undermine performance.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-nouns-8", "lesson": "nouns", "front": "envious of", "back": "envidioso de alguien o algo", "example": "She was envious of her friend's free time.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-nouns-9", "lesson": "nouns", "front": "a pang of jealousy", "back": "una punzada de celos / envidia", "example": "He felt a pang of jealousy when she succeeded.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-nouns-10", "lesson": "nouns", "front": "word formation: -ous → -y", "back": "jealous → jealousy; cambia el sufijo", "example": "Jealousy should not eclipse genuine admiration.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-nouns-11", "lesson": "nouns", "front": "word formation: -ion", "back": "exhaust → exhaustion; sustantivo", "example": "Exhaustion is not the same as lack of motivation.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-writing-1", "lesson": "writing", "front": "engage on social media", "back": "participar en redes sociales", "example": "Young people engage on several platforms.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-writing-2", "lesson": "writing", "front": "like-minded people", "back": "personas con intereses o ideas afines", "example": "She joined a community of like-minded people.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-writing-3", "lesson": "writing", "front": "at the click of a button", "back": "con solo pulsar un botón", "example": "Information can be shared at the click of a button.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-writing-4", "lesson": "writing", "front": "a case in point", "back": "un ejemplo ilustrativo; registro formal", "example": "A case in point is influencer advertising.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-writing-5", "lesson": "writing", "front": "on balance", "back": "en conjunto; para concluir una valoración", "example": "On balance, social media can be beneficial.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-writing-6", "lesson": "writing", "front": "be susceptible to", "back": "ser susceptible / vulnerable a", "example": "Teenagers may be susceptible to peer pressure.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-writing-7", "lesson": "writing", "front": "endorse a product", "back": "respaldar o promocionar un producto", "example": "Influencers are paid to endorse products.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-writing-8", "lesson": "writing", "front": "bring about change", "back": "provocar un cambio", "example": "Campaigns can bring about change.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-writing-9", "lesson": "writing", "front": "a force for good", "back": "una fuerza para el bien", "example": "Technology may be a force for good.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-writing-10", "lesson": "writing", "front": "spread knowledge", "back": "difundir conocimientos", "example": "Online platforms can spread knowledge quickly.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-modals-1", "lesson": "modals", "front": "may as well + infinitive", "back": "mejor hacer algo dadas las circunstancias", "example": "We may as well walk.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-modals-2", "lesson": "modals", "front": "might at least + infinitive", "back": "reproche por una cortesía mínima", "example": "You might at least offer to help.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-modals-3", "lesson": "modals", "front": "could have + past participle", "back": "posibilidad anterior; o reproche según el contexto", "example": "You could have sent a card.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-modals-4", "lesson": "modals", "front": "hardly likely", "back": "muy poco probable", "example": "That explanation is hardly likely to be true.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-modals-5", "lesson": "modals", "front": "highly unlikely", "back": "sumamente improbable", "example": "It is highly unlikely to rain.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-modals-6", "lesson": "modals", "front": "stand a chance", "back": "tener posibilidades de éxito", "example": "She stands a chance of winning.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-vocab-1", "lesson": "vocab", "front": "a formidable challenge", "back": "un reto formidable", "example": "The project presents a formidable challenge.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-vocab-2", "lesson": "vocab", "front": "a dismal failure", "back": "un fracaso rotundo", "example": "The launch was a dismal failure.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-vocab-3", "lesson": "vocab", "front": "a lifelong ambition", "back": "una ambición de toda la vida", "example": "Learning to fly was her lifelong ambition.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-vocab-4", "lesson": "vocab", "front": "rise to the challenge", "back": "estar a la altura del reto", "example": "He rose to the challenge.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-vocab-5", "lesson": "vocab", "front": "meet with failure", "back": "fracasar, no conseguir el resultado", "example": "The proposal met with failure.", "v422": true});
+COURSE_DATA.cards.push({"id": "v422-u1-vocab-6", "lesson": "vocab", "front": "be fully qualified", "back": "estar plenamente cualificado", "example": "She is fully qualified for the position.", "v422": true});
+})();

@@ -1,0 +1,207 @@
+/* Unidad 3: extensión mínima sobre los estilos existentes de Unit 1 y Unit 2 */
+.u3-academy .u3-home-brand{text-decoration:none;color:inherit;display:flex;align-items:center;gap:12px}
+.u3-academy #lessons-nav .nav-lesson{width:100%;min-height:58px;display:flex;align-items:flex-start;gap:11px;text-align:left;padding:11px 12px;border:0;border-radius:10px;background:transparent;color:#e5f4f0;cursor:pointer;margin:2px 0;font:inherit}
+.u3-academy #lessons-nav .nav-lesson .num{width:30px;min-width:30px;min-height:30px;border-radius:8px;background:#355e5b;display:grid;place-items:center;font-size:.9rem}
+.u3-academy #lessons-nav .nav-lesson .copy{min-width:0;flex:1;font-size:.87rem;font-weight:700;line-height:1.35;overflow-wrap:anywhere}
+.u3-academy #lessons-nav .nav-lesson .copy small{display:block;color:#c0d9d5;font-size:.72rem;font-weight:500;line-height:1.45;margin-top:3px}
+.u3-academy #lessons-nav .nav-lesson.active{background:#34796d;color:#fff}
+.u3-academy #lessons-nav .nav-lesson:hover{background:#315e59}
+.u3-academy #lessons-nav .nav-lesson.active:hover{background:#34796d}
+.u3-academy .u3-section-head{margin:0 0 19px}
+.u3-academy .u3-section-head .eyebrow{display:block;margin-bottom:6px}
+.u3-academy .u3-section-head h1{font-size:clamp(1.45rem,2.9vw,2.15rem);line-height:1.22;margin:.25em 0;color:var(--ink,#203d42)}
+.u3-academy .u3-section-head p{max-width:78ch;color:var(--muted,#56706f)}
+.u3-academy .u3-activities{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:13px;margin:18px 0}
+.u3-academy .u3-activity-card{font:inherit;color:var(--ink,#153a39);text-align:left;background:var(--surface,#fff);border:1.5px solid #bed1cb;border-radius:15px;padding:20px;min-height:145px;display:flex;flex-direction:column;gap:8px;cursor:pointer}
+.u3-academy .u3-activity-card:hover,.u3-academy .u3-activity-card:focus-visible{outline:3px solid #4c9b88;outline-offset:2px}
+.u3-academy .u3-activity-card strong{font-size:1.05rem}
+.u3-academy .u3-pill{display:inline-block;font-size:.75rem;font-weight:800;color:#205f54;background:#e1f1e9;border-radius:999px;padding:5px 10px;max-width:max-content}
+.u3-academy .u3-source-line{font-size:.86rem;line-height:1.5;color:var(--muted,#42615f)}
+.u3-academy .u3-completion{font-size:.78rem;font-weight:700;margin-top:auto;color:#285d55}
+.u3-academy .u3-task{background:var(--surface,#fff);border:1px solid var(--border,#c6d0cf);border-radius:15px;padding:clamp(16px,3vw,29px);margin:16px 0 24px}
+.u3-academy .u3-task h2{margin:0 0 10px;font-size:1.28rem}
+.u3-academy .u3-task p{line-height:1.72}
+.u3-academy .u3-question{padding:17px 0;border-top:1px solid var(--border,#dbe1de);margin-top:5px;overflow-wrap:anywhere}
+.u3-academy .u3-question:first-child{border-top:0}
+.u3-academy .u3-question strong{display:block;margin:0 0 10px;font-size:1.02rem}
+.u3-academy .u3-choice{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;margin:6px 0;background:var(--surface,#fff);border:1px solid #b8cbc5;border-radius:10px;cursor:pointer;min-height:46px}
+.u3-academy .u3-choice:has(input:checked){background:#e4f3ed;border-color:#267362;color:#173d34}
+.u3-academy .u3-choice input{min-width:19px;min-height:19px;flex-shrink:0;margin-top:2px}
+.u3-academy .u3-answer{border:1.5px solid #8baea4;background:var(--surface,#fff);border-radius:9px;min-height:42px;min-width:112px;max-width:100%;width:clamp(112px,14vw,220px);font:inherit;color:inherit;padding:8px 9px;margin:4px 5px;vertical-align:baseline}
+.u3-academy .u3-answer:focus-visible,.u3-academy input:focus-visible,.u3-academy select:focus-visible,.u3-academy button:focus-visible{outline:3px solid #c8883e;outline-offset:2px}
+.u3-academy .u3-answer[data-checked="true"]{background:#e3f6e9;border-color:#207d58}
+.u3-academy .u3-answer[data-checked="false"]{background:#fff0ed;border-color:#bc6652}
+.u3-academy textarea.u3-answer{width:100%;min-height:130px;resize:vertical}
+.u3-academy .u3-paragraph{line-height:1.94;padding:16px;border:1px solid var(--border,#d6ded9);border-radius:12px;margin:9px 0;background:var(--surface,#fff)}
+.u3-academy .u3-paragraph .u3-gap{display:inline-flex;align-items:center;gap:6px;padding:2px 6px;background:rgba(85,146,131,.1);border-radius:8px;flex-wrap:wrap}
+.u3-academy .u3-gap select{min-width:78px;min-height:40px;padding:8px;border:1px solid #779d95;border-radius:8px;background:var(--surface,#fff);color:inherit}
+.u3-academy .u3-options{border:1px solid #9cbab1;border-radius:13px;margin:10px 0;padding:9px 16px;background:var(--surface,#fff)}
+.u3-academy .u3-options summary{cursor:pointer;font-weight:800;padding:9px 0}
+.u3-academy .u3-options p{border-top:1px solid #ddd;padding:10px 0;margin:0}
+.u3-academy .u3-bank{padding:13px 15px;margin:15px 0;border:1px solid #95b8ac;background:#f5fbf6;border-radius:13px;color:#1b423b}
+.u3-academy .u3-bank .u3-bank-choices{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.u3-academy .u3-bank button{border:1px solid #8eafa4;background:#fff;border-radius:9px;padding:9px 12px;min-height:40px;color:#184a3b;cursor:pointer;font:inherit}
+.u3-academy .u3-bank button.used{background:#d9e9e2;border-color:#34745f;font-weight:800}
+.u3-academy .u3-bank p{font-size:.88rem;margin:5px 0}
+.u3-academy .u3-actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.u3-academy .u3-actions .btn{min-height:43px}
+.u3-academy .u3-result{padding:10px 12px;border-radius:9px;font-size:.92rem;margin:9px 0;line-height:1.5}
+.u3-academy .u3-result.ok{background:#e1f5e8;color:#135b40}
+.u3-academy .u3-result.bad{background:#ffede8;color:#923e32}
+.u3-academy .u3-summary{background:#f0f4eb;color:#193c38;border-left:4px solid #377968;padding:14px;border-radius:9px;font-weight:700;margin:20px 0}
+.u3-academy .u3-source-pages{margin:16px 0;padding:11px 16px;border:1px solid #b5c6bf;border-radius:12px}
+.u3-academy .u3-source-pages summary{font-weight:800;cursor:pointer;padding:9px 0}
+.u3-academy .u3-source-pages img{width:min(100%,800px);height:auto;display:block;margin:14px auto;border:1px solid #d3d3cd;background:#fff}
+.u3-academy .u3-instruction{border-left:4px solid #c18a4a;background:#fdf7e9;padding:12px 14px;border-radius:7px;color:#5a3e20}
+.u3-academy .u3-grammar{border-left:4px solid #3a8270;padding:15px 20px;border-radius:12px;background:var(--surface,#fff);margin:15px 0}
+.u3-academy .u3-grammar li{margin:7px 0}
+.u3-academy .u3-audio{width:100%;margin:13px 0}
+.u3-academy .u3-shadow-nav{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin:17px 0}
+.u3-academy .u3-shadow-nav label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:.85rem}
+.u3-academy .u3-shadow-nav select,.u3-academy .u3-shadow-nav input{min-height:43px;max-width:240px;border:1px solid #9ab1aa;border-radius:8px;background:var(--surface,#fff);color:inherit;padding:9px;font:inherit}
+.u3-academy .u3-shadow-card{border:1px solid #b6c9c2;border-radius:13px;background:var(--surface,#fff);padding:15px;margin:12px 0}
+.u3-academy .u3-shadow-card blockquote{padding:0;border:0;margin:11px 0;font-size:1.04rem;line-height:1.6}
+.u3-academy .u3-shadow-card summary{font-weight:800;cursor:pointer;padding:7px 0}
+.u3-academy .u3-shadow-card audio{width:100%}
+.u3-academy .u3-shadow-list .u3-shadow-card{display:grid;grid-template-columns:minmax(0,2fr) minmax(140px,1fr);gap:8px 15px;align-items:center;padding:10px 14px}
+.u3-academy .u3-shadow-list .u3-shadow-card blockquote{font-size:.93rem;margin:2px 0}
+.u3-academy .u3-shadow-list .u3-shadow-card .u3-trans{font-size:.9rem;margin:0}
+.u3-academy .u3-shadow-list .u3-shadow-card audio{grid-column:1/-1}
+.u3-academy .u3-shadow-list .u3-shadow-card .u3-card-buttons{grid-column:1/-1}
+.u3-academy .u3-card-buttons{display:flex;gap:8px;flex-wrap:wrap;margin:9px 0}
+.u3-academy .u3-card-buttons button{padding:8px 10px;border:1px solid #9fbcb4;border-radius:8px;background:var(--surface,#fff);font:inherit;color:inherit}
+.u3-academy .u3-active-source{font-size:.81rem;color:#6b5240}
+.u3-academy .u3-warning{border-left:4px solid #b67832;background:#fff5dd;padding:13px 16px;border-radius:8px;color:#654614}
+.u3-academy .u3-overview-stats{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.u3-academy .u3-stat{padding:13px 18px;border:1px solid #b5d2c8;border-radius:12px;background:var(--surface,#fff);min-width:145px}
+.u3-academy .u3-stat b{display:block;font-size:1.6rem}
+.u3-academy .u3-feedback{min-height:15px}
+.u3-academy .u3-status-line{margin-top:auto;font-size:.81rem;opacity:.82}
+.u3-academy .u3-toast{position:fixed;bottom:16px;right:20px;background:#153d39;color:white;padding:12px 17px;border-radius:11px;max-width:50ch;z-index:30;display:none}
+.u3-academy .u3-toast:not(:empty){display:block}
+html[data-theme="dark"] .u3-academy .u3-bank{background:#1c3734;color:#e3f5eb}
+html[data-theme="dark"] .u3-academy .u3-instruction,html[data-theme="dark"] .u3-academy .u3-warning{color:#4a371d}
+@media(max-width:840px){.u3-academy #topbar{display:none}.u3-academy #sidebar:not(.open){visibility:hidden}.u3-academy .u3-shadow-list .u3-shadow-card{grid-template-columns:1fr}.u3-academy .u3-answer{font-size:16px}.u3-academy .u3-activities{grid-template-columns:1fr}}
+
+/* v4.27 — mismos patrones de interfaz de U1/U2: cabecera, tarjetas, grammar y review */
+.u3-academy .page-head.u3-section-head{margin:0 0 18px;max-width:960px}
+.u3-academy .page-head.u3-section-head h1{font-size:clamp(1.6rem,3vw,2.1rem)}
+.u3-academy .u3-activities.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin:14px 0 24px}
+.u3-academy .lesson-card.u3-activity-card{background:var(--surface,#fff);border:1px solid var(--line,#cbd8d4);border-radius:13px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.03);min-height:138px}
+.u3-academy .lesson-card.u3-activity-card .pill{align-self:flex-start}
+.u3-academy .u3-task.card{border-radius:13px;box-shadow:0 2px 8px rgba(0,0,0,.025);max-width:1050px}
+.u3-academy .u3-grammar-lesson{margin:16px 0 25px;padding:clamp(16px,2.5vw,26px);max-width:1080px}
+.u3-academy .u3-grammar-lesson>h2{font-size:1.4rem;margin:13px 0 8px}
+.u3-academy .u3-grammar-lead{max-width:85ch;line-height:1.65}
+.u3-academy .u3-grammar-blocks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:12px;margin:19px 0}
+.u3-academy .u3-grammar-block{border:1px solid #bbd1ca;background:var(--surface,#fff);border-radius:11px;padding:14px 17px}
+.u3-academy .u3-grammar-block h3{font-size:1rem;margin:0 0 9px;color:var(--ink,#21403d)}
+.u3-academy .u3-grammar-block p{line-height:1.52;margin:9px 0}
+.u3-academy .u3-grammar-block ul{padding-left:21px;margin:12px 0}
+.u3-academy .u3-grammar-block li{margin:6px 0}
+.u3-academy .u3-grammar-warning{border-left:3px solid #bc9048;padding:8px 10px;background:#fff7ea;color:#5f4122;font-size:.87rem}
+.u3-academy .u3-grammar-to-tasks{padding:10px 0 0}
+.u3-academy .u3-grammar-to-tasks h3{font-size:1.03rem}
+.u3-academy .u3-grammar-to-tasks button{display:grid;width:100%;cursor:pointer;text-align:left;color:#1b4e45;border:1px solid #c0d0cc}
+.u3-academy .u3-grammar-inline{padding:11px 16px;border:1px solid #a6c7bd;border-radius:12px;margin:14px 0;background:var(--surface,#fff)}
+.u3-academy .u3-grammar-inline>summary{padding:9px 0;font-weight:800;cursor:pointer}
+.u3-academy .u3-grammar-inline .u3-grammar-to-tasks{display:none}
+.u3-academy .u3-review-mode{display:flex;flex-wrap:wrap;gap:11px;border:1px solid #bdcbc5;border-radius:9px;margin:13px 0;padding:13px}
+.u3-academy .u3-review-mode legend{font-weight:800;padding:0 6px}
+.u3-academy .u3-review-mode label{display:flex;gap:8px;align-items:center;padding:5px}
+.u3-academy .exam-intro{max-width:1050px;padding:clamp(16px,3vw,27px)}
+.u3-academy .exam-intro h2{margin:15px 0 9px}
+.u3-academy .exam-syllabus-link{width:100%;border:1px solid #b5cac4;text-align:left;color:var(--ink,#203d42);cursor:pointer;font:inherit}
+.u3-academy .exam-syllabus-link:hover{background:#e4f4ee}
+.u3-academy .exam-jump{margin:15px 0;border:1px solid #a7bbb3;border-radius:10px;padding:11px 15px}
+.u3-academy .exam-jump>summary{cursor:pointer;font-weight:750}
+.u3-academy .exam-section-nav{padding:12px 0 0}
+.u3-academy .exam-status .meter{display:block;width:170px;min-width:100px;height:9px;border-radius:8px;background:#c8dadb;overflow:hidden}
+.u3-academy .exam-status .meter span{display:block;background:#148174;height:100%;margin:0}
+.u3-academy .exam-bottom-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.u3-academy .exam-feedback-group{margin:9px 0;padding:15px}
+.u3-academy .exam-feedback-group summary{cursor:pointer;font-weight:800}
+.u3-academy .exam-feedback-group .exam-solution-item{padding:10px 0;border-top:1px solid #d3dcd8}
+.u3-academy .exam-skill{padding:14px 18px}
+.u3-academy .exam-result-hero{margin:14px 0 22px}
+.u3-academy .u3-shadow-panel{max-width:1120px}
+.u3-academy .u3-shadow-panel .c1-original-controls{align-items:center;gap:10px}
+.u3-academy .u3-shadow-panel .c1-original-controls select,.u3-academy .u3-shadow-panel .c1-original-controls input{padding:7px 10px;min-height:40px}
+.u3-academy .u3-shadow-panel .c1-original-view-switch{display:flex;gap:8px;margin:14px 0}
+.u3-academy .u3-shadow-panel .c1-original-view-switch button[aria-pressed=true]{background:#24695d;color:#fff;border-color:#24695d}
+.u3-academy .u3-shadow-panel .u3-shadow-search{margin:12px 0}
+.u3-academy .u3-shadow-panel .u3-shadow-search input{border:1px solid #9db5ad;border-radius:8px;min-height:43px;padding:8px;margin:0 8px;width:min(100%,310px)}
+.u3-academy .u3-shadow-panel .c1-original-card h4{margin:8px 0 2px}
+.u3-academy .u3-shadow-panel .c1-original-card blockquote{font-size:1rem;line-height:1.58;margin:10px 0}
+.u3-academy .u3-shadow-panel .c1-original-card details summary{cursor:pointer;font-weight:700;padding:8px 0}
+.u3-academy .u3-shadow-panel audio{display:block;width:100%;margin:10px 0}
+.u3-academy .u3-shadow-panel .c1-original-compact-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(140px,250px);align-items:center;gap:5px 15px;border:1px solid #cfdfd8;border-radius:10px;background:var(--surface,#fff);padding:12px;margin:0}
+.u3-academy .u3-shadow-panel .c1-original-compact-row audio{grid-column:2;grid-row:1}
+.u3-academy .u3-shadow-panel .c1-original-compact-row .c1-original-card-actions{grid-column:1 / -1;margin:5px 0}
+.u3-academy .u3-shadow-panel .c1-original-compact-row blockquote{font-size:.95rem;margin:7px 0}
+.u3-academy .u3-shadow-panel .c1-original-compact-row .c1-original-translation{margin:5px 0;font-size:.9rem}
+.u3-academy .u3-shadow-panel .c1-original-cue strong{font-weight:850;color:var(--ink,#154c42);text-decoration:underline;text-decoration-color:#96c9ad;text-underline-offset:3px}
+.u3-academy .u3-shadow-panel .c1-original-card-actions button[aria-pressed=true]{background:#d6eae0;border-color:#589980;font-weight:800}
+.u3-academy .u3-shadow-panel .u3-warning{margin:14px 0;color:#60441c}
+html[data-theme='dark'] .u3-academy .u3-grammar-block,html[data-theme='dark'] .u3-academy .u3-shadow-panel .c1-original-compact-row{background:#263c3d;color:#ecf4ee;border-color:#728780}
+html[data-theme='dark'] .u3-academy .u3-grammar-block h3,html[data-theme='dark'] .u3-academy .u3-shadow-panel .c1-original-cue strong{color:#bdebd1}
+@media(max-width:760px){.u3-academy .u3-shadow-panel .c1-original-compact-row{display:block}.u3-academy .u3-shadow-panel .c1-original-controls{align-items:stretch}.u3-academy .u3-grammar-blocks{grid-template-columns:1fr}}
+
+/* v4.28 · Igualación del menú lateral de Unidad 3 con Unidades 1 y 2. */
+.u3-academy #sidebar #lessons-nav .nav-lesson {
+  width:100%;display:flex;align-items:flex-start;gap:12px;text-align:left;
+  min-height:0;padding:11px;margin:0 0 3px;border:0;border-radius:10px;
+  background:transparent;color:#d9e7ec;font:inherit;cursor:pointer;
+}
+.u3-academy #sidebar #lessons-nav .nav-lesson .num {
+  width:28px;min-width:28px;height:28px;min-height:28px;flex:0 0 28px;
+  border:1px solid #728c95;border-radius:50%;background:transparent;
+  display:grid;place-items:center;font-size:.75rem;
+}
+.u3-academy #sidebar #lessons-nav .nav-lesson .copy {
+  min-width:0;flex:1;font-size:.83rem;font-weight:650;line-height:1.35;
+  overflow-wrap:anywhere;
+}
+.u3-academy #sidebar #lessons-nav .nav-lesson .copy small {
+  display:block;color:#cbdeda;font-size:.68rem;font-weight:500;
+  line-height:1.45;margin-top:3px;
+}
+.u3-academy #sidebar #lessons-nav .nav-lesson:hover,
+.u3-academy #sidebar #lessons-nav .nav-lesson.active,
+.u3-academy #sidebar #lessons-nav .nav-lesson.active:hover {background:#3D5B5D;color:#fff}
+/* Review destacado igual que el examen final de las unidades anteriores. */
+.u3-academy #sidebar #lessons-nav .nav-lesson.nav-final-exam {
+  border:1.5px solid #80b8b0!important;background:#1b5157!important;
+  color:#fff!important;margin:15px 0 9px;padding:13px 11px;
+  border-radius:10px;box-shadow:0 1px 0 rgba(255,255,255,.09);
+}
+.u3-academy #sidebar #lessons-nav .nav-lesson.nav-final-exam:hover,
+.u3-academy #sidebar #lessons-nav .nav-lesson.nav-final-exam.active {background:#286e6b!important}
+.u3-academy #sidebar #lessons-nav .nav-final-exam .copy,
+.u3-academy #sidebar #lessons-nav .nav-final-exam .copy small {color:#f1faf7!important}
+.u3-academy #sidebar #lessons-nav .nav-final-exam .num {border-color:#b5ece3;color:#fff}
+/* Subenlaces visibles bajo cada apartado de Grammar. */
+.u3-academy #sidebar .u3-grammar-nav-group {
+  margin:0 0 8px 23px;padding:3px 0 4px 12px;
+  border-left:1px solid #69948f;display:grid;gap:2px;
+}
+.u3-academy #sidebar .u3-grammar-nav-link {
+  display:flex;align-items:flex-start;gap:7px;width:100%;text-align:left;
+  font:inherit;font-size:.77rem;font-weight:650;line-height:1.34;
+  background:transparent;border:0;border-radius:7px;color:#d7ebe7;
+  padding:7px 6px;min-height:38px;cursor:pointer;
+}
+.u3-academy #sidebar .u3-grammar-nav-link span:last-child {min-width:0;overflow-wrap:anywhere}
+.u3-academy #sidebar .u3-grammar-nav-link small {
+  display:block;font-size:.68rem;color:#adcac5;font-weight:500;margin-top:2px;
+}
+.u3-academy #sidebar .u3-grammar-nav-link:hover,
+.u3-academy #sidebar .u3-grammar-nav-link:focus-visible,
+.u3-academy #sidebar .u3-grammar-nav-link.active {background:#3D5B5D;color:#fff}
+.u3-academy #sidebar .u3-grammar-nav-link:focus-visible {outline:2px solid #f0c27e;outline-offset:1px}
+@media (max-width:840px) {
+  .u3-academy #sidebar .u3-grammar-nav-link {min-height:43px}
+}
+
+/* v4.37: mantener párrafos de los ejercicios cloze con huecos en línea */
+.u3-academy .u3-inline-passage { white-space: pre-line; line-height: 2.35; }

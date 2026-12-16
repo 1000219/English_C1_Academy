@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <base href="../">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#174d50">
+  <title>Mi vocabulario personal | English C1 Academy</title>
+  <link rel="stylesheet" href="compartido/css/styles.css?v=455">
+  <link rel="stylesheet" href="compartido/css/unit-resources.css?v=448">
+  <link rel="stylesheet" href="compartido/css/library-layout.css?v=455">
+  <link rel="stylesheet" href="compartido/css/academy-context-navigation.css?v=461">
+  <link rel="stylesheet" href="compartido/css/personal-vocab.css?v=463">
+  <script defer src="compartido/js/library-preferences.js?v=458"></script>
+  <script defer src="compartido/js/academy-unit-catalog.js"></script>
+  <script defer src="compartido/js/academy-mobile-navigation.js?v=461"></script>
+  <script defer src="compartido/js/personal-vocab-store.js?v=461"></script>
+  <script defer src="compartido/js/personal-vocab-translations.js?v=462"></script>
+  <script defer src="compartido/js/personal-vocab-translate.js?v=462"></script>
+  <script defer src="compartido/js/personal-vocab.js?v=463"></script>
+  <script defer src="compartido/js/academy-context-navigation.js?v=461"></script>
+</head>
+<body class="unit-resource-page library-page pv-library-page">
+<a class="skip" href="compartido/mi-vocabulario.html#pv-main">Saltar al contenido</a>
+<header class="unit-resource-header library-header">
+  <a href="index.html">English C1 Academy</a>
+  <a href="index.html#bibliotecas">← Volver a la página principal</a>
+  <div class="library-reading-tools" role="group" aria-label="Ajustes de lectura">
+    <button type="button" data-library-font="-1" aria-label="Reducir tamaño de letra">A−</button>
+    <button type="button" data-library-font="1" aria-label="Aumentar tamaño de letra">A+</button>
+    <button type="button" data-library-theme aria-label="Activar modo oscuro" aria-pressed="false">☾</button>
+  </div>
+</header>
+<main id="pv-main" class="unit-resource-shell study-shell pv-main" tabindex="-1">
+  <div class="page-head pv-page-head">
+    <h1>Mi vocabulario personal</h1>
+    <p>Guarda las palabras y expresiones que encuentres en el curso o fuera de él. Acepta una traducción sugerida con un clic o edítala. Repásalas a tu ritmo.</p>
+    <div class="pv-actions">
+      <button type="button" id="pv-add-one" class="pv-button pv-primary">+ Añadir palabra</button>
+      <button type="button" id="pv-add-many" class="pv-button">Añadir varias</button>
+    </div>
+    <noscript><p>Activa JavaScript para añadir y repasar tarjetas personales.</p></noscript>
+  </div>
+  <section class="pv-stats" aria-label="Progreso de vocabulario personal">
+    <div class="pv-stat"><span>Total de tarjetas</span><strong id="pv-stat-total">0</strong></div>
+    <div class="pv-stat pv-stat-due"><span>Pendientes de repasar</span><strong id="pv-stat-due">0</strong></div>
+    <div class="pv-stat"><span>Sin traducción</span><strong id="pv-stat-untranslated">0</strong></div>
+    <div class="pv-stat"><span>Aprendidas</span><strong id="pv-stat-learned">0</strong></div>
+  </section>
+  <details class="pv-more">
+    <summary>Más estadísticas y copia de seguridad</summary>
+    <p>Por aprender: <strong id="pv-stat-new">0</strong> · En aprendizaje: <strong id="pv-stat-learning">0</strong> · Repasos realizados: <strong id="pv-stat-reviews">0</strong></p>
+    <p>El vocabulario se guarda en este navegador. Exporta una copia para llevarla a otro dispositivo o recuperarla si borras los datos del navegador. La importación conserva las tarjetas que ya tienes y combina las revisiones más recientes del mismo identificador.</p>
+    <div class="pv-actions"><button type="button" id="pv-export" class="pv-button">Exportar JSON</button><button type="button" id="pv-import" class="pv-button">Importar JSON</button><input id="pv-import-file" type="file" accept=".json,application/json" hidden></div>
+  </details>
+  <div class="pv-view-bar">
+    <div class="pv-switch" role="group" aria-label="Vista de mi vocabulario">
+      <button type="button" id="pv-tab-list" class="pv-button" aria-pressed="true" aria-controls="pv-list">Lista de palabras</button>
+      <button type="button" id="pv-tab-review" class="pv-button" aria-pressed="false" aria-controls="pv-review">Tarjetas interactivas</button>
+    </div>
+    <button type="button" id="pv-practice-due" class="pv-button">Repasar pendientes (0)</button>
+  </div>
+  <section id="pv-filters" class="pv-filters" aria-label="Filtrar las tarjetas">
+    <div class="pv-field pv-search-field"><label for="pv-search">Buscar palabra, traducción o contexto</label><input id="pv-search" type="search" placeholder="Buscar"></div>
+    <div class="pv-field"><label for="pv-filter-unit">Unidad</label><select id="pv-filter-unit"><option value="all">Todas las unidades</option></select></div>
+    <div class="pv-field"><label for="pv-filter-category">Categoría</label><select id="pv-filter-category"><option value="all">Todas</option></select></div>
+    <div class="pv-field"><label for="pv-filter-status">Estado</label><select id="pv-filter-status"><option value="all">Todos</option><option value="due">Pendientes de repasar</option><option value="new">Por aprender</option><option value="learning">En aprendizaje</option><option value="learned">Aprendidas</option><option value="untranslated">Sin traducción</option></select></div>
+    <p id="pv-result-count" class="pv-muted" role="status">0 tarjetas</p>
+  </section>
+  <section id="pv-list" class="pv-list" aria-label="Lista de palabras y significados"></section>
+  <section id="pv-review" aria-label="Tarjetas interactivas de repaso" hidden></section>
+  <dialog id="pv-bulk-dialog" class="pv-dialog" aria-labelledby="pv-bulk-title">
+    <form id="pv-bulk-form">
+      <div class="pv-dialog-head"><h2 id="pv-bulk-title">Añadir varias palabras</h2><button type="button" id="pv-bulk-close" class="pv-button pv-close" aria-label="Cerrar">✕</button></div>
+      <div class="pv-dialog-content">
+        <p>Escribe o pega una palabra o expresión por línea. Si conoces la traducción, sepárala con una tabulación o una raya larga (—).</p>
+        <label for="pv-bulk-text">Palabras y traducciones</label>
+        <textarea id="pv-bulk-text" rows="7" required maxlength="25000" placeholder="come across — encontrarse con&#10;take for granted — dar por sentado&#10;nevertheless"></textarea>
+        <label for="pv-bulk-unit">Unidad o procedencia de la lista</label><select id="pv-bulk-unit"></select>
+        <label for="pv-bulk-category">Categoría</label><select id="pv-bulk-category"></select>
+        <p id="pv-bulk-message" class="pv-form-status" role="status"></p>
+        <p class="pv-muted">Hasta 100 líneas por operación. Las palabras repetidas se omiten; podrás completar las traducciones más tarde.</p>
+      </div>
+      <div class="pv-dialog-actions"><button type="submit" class="pv-button pv-primary">Guardar lista</button><button type="button" class="pv-button" id="pv-bulk-done">Cerrar</button></div>
+    </form>
+  </dialog>
+</main>
+<footer class="unit-resource-footer">Vocabulario personal · No modifica el progreso de las actividades del libro.</footer>
+</body>
+</html>

@@ -1,0 +1,10 @@
+.v440-cue-controls{border:1px solid var(--border,#d5dbe4);border-radius:10px;padding:.8rem;margin:.55rem 0 1rem;background:color-mix(in srgb,var(--accent,#245a6c) 5%,white);font-size:.88rem;}
+.v440-cue-note{margin:.15rem 0 .65rem;max-width:85ch;line-height:1.5}
+.v440-cue-row{display:flex;flex-wrap:wrap;align-items:end;gap:.45rem .75rem}
+.v440-cue-row label{display:grid;gap:.3rem;font-size:.9rem}
+.v440-cue-row input{width:7.5rem;max-width:100%;padding:.4rem;border-radius:6px;border:1px solid #8c9ba8;background:#fff;color:#17293d}
+.v440-cue-row button{border-radius:7px;background:#fff;border:1px solid #8299aa;color:#1a3646;padding:.48rem .65rem;cursor:pointer}
+.v440-cue-row button:focus-visible{outline:3px solid #ff951f;outline-offset:3px}
+.v440-cue-error{margin:.65rem 0 .1rem;font-size:.85rem}
+.v440-audio-alert{border-left:4px solid #a83932;padding:.45rem .75rem;background:#fff0e8}
+@media (prefers-color-scheme:dark){.v440-cue-controls{background:#20313b;color:#fff}.v440-cue-row button{background:#31495b;color:white}.v440-cue-row input{background:#283846;color:#fff}}

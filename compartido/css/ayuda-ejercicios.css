@@ -1,0 +1,18 @@
+
+/* v4.33 · Ayudas accesibles y textos de los libros sin alterar la identidad visual */
+.u3-optional-help{border:1px solid #b9d5d1;border-radius:12px;padding:.7rem 1rem;margin:1rem 0;background:#f1f8f5}
+.u3-optional-help>summary{cursor:pointer;font-weight:700;color:#164d50;padding:.35rem}
+.u3-optional-help>p{margin:.7rem 0}
+.u3-source-text pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:.9rem;line-height:1.5;max-height:24rem;overflow:auto;padding:1rem;background:#fff;border-radius:8px;border:1px solid #ddd}
+.u3-help-warning{padding:1rem;border-left:4px solid #bb8840;background:#fffaed;line-height:1.55}
+.u3-optional-help:focus-within{outline:2px solid #196367;outline-offset:2px}
+
+.u3-inline-question-hint{margin:.5rem 0 1rem;padding:.35rem .8rem;border-left:3px solid #8fbab4;border-radius:4px;background:#f7faf8}
+.u3-inline-question-hint summary{font-weight:600;cursor:pointer;font-size:.93rem}
+.u3-inline-question-hint p{font-size:.95rem;line-height:1.5}
+
+/* v4.36: fuente editorial legible cerca de los controles sin modificar el diseño de las unidades 1-3 */
+.u3-original-context{margin:1rem 0;border:1px solid #b5b8b1;border-radius:12px;background:var(--card-bg,#fff)}
+.u3-original-excerpt{white-space:pre-wrap;overflow-wrap:anywhere;max-height:36rem;overflow:auto;font:inherit;line-height:1.7;padding:1rem;margin:0;color:inherit;background:transparent}
+.u3-inline-choice{min-width:11rem;max-width:min(100%,32rem);font:inherit;margin:0.2rem 0.35rem;padding:.35rem;vertical-align:baseline}
+@media(max-width:700px){.u3-inline-choice{max-width:100%;min-width:0}.u3-original-excerpt{max-height:26rem}}

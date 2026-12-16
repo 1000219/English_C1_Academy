@@ -1,0 +1,17 @@
+/* v4.29 · Sólo U2 y U3: gramática con el patrón de Unidad 1. */
+#sidebar .grammar-side-group{margin:0 0 10px 23px;padding:3px 0 5px 12px;border-left:1px solid #69948f;display:grid;gap:2px}
+#sidebar .grammar-side-link{display:flex;align-items:flex-start;gap:7px;width:100%;text-align:left;font:inherit;font-size:.77rem;font-weight:650;line-height:1.34;background:transparent;border:0;border-radius:7px;color:#d7ebe7;padding:7px 6px;min-height:38px;cursor:pointer}
+#sidebar .grammar-side-link span:last-child{min-width:0;overflow-wrap:anywhere}
+#sidebar .grammar-side-link small{display:block;font-size:.68rem;color:#adcac5;font-weight:500;margin-top:2px}
+#sidebar .grammar-side-link:hover,#sidebar .grammar-side-link.active,#sidebar .grammar-side-link:focus-visible{background:#3D5B5D;color:#fff}
+#sidebar .grammar-side-link:focus-visible{outline:2px solid #e9c182;outline-offset:2px}
+.u3-academy .u3-unified-grammar .card{max-width:1000px}
+.u3-academy .u3-unified-grammar .card>h3{font-size:1.22rem;margin:14px 0 10px}
+.u3-academy .u3-unified-grammar .example{margin:10px 0}
+.u3-academy .u3-unified-grammar .teaching-avoid{margin:9px 0 17px;padding:10px 13px;border-left:4px solid #bd8443;background:#faf0de;color:#634224;border-radius:8px}
+.u3-academy .u3-grammar-practice{max-width:1000px}
+.u3-academy .u3-grammar-practice button.task-row{width:100%;text-align:left}
+@media(prefers-reduced-motion:reduce){#sidebar .grammar-side-link{scroll-behavior:auto}}
+
+/* Evita duplicar el enlace de gramática que el script legado añade al índice U2. */
+body.u2-academy #sidebar .c1-shadow-sub[data-c1-grammar]{display:none!important}

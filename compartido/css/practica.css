@@ -1,0 +1,14 @@
+
+.u445-writing{display:block;width:100%;max-width:100%;box-sizing:border-box;line-height:1.55;resize:vertical;margin-top:.7rem;min-height:5rem}
+.u445-assessment{border:1px solid var(--border,#d4dce8);border-radius:12px;padding:1rem;margin:1.1rem 0;background:var(--card,#fff)}
+.u445-assessment legend{font-weight:700;padding:0 .4rem}
+.u445-check{display:flex;align-items:flex-start;gap:.7rem;padding:.5rem 0;cursor:pointer}
+.u445-check input{flex:0 0 auto;width:1.15rem;height:1.15rem;margin-top:.2rem}
+.u3-review-writing{margin-top:1.2rem}
+.u3-review-writing .module-list{margin-top:.8rem}
+.u3-review-writing .task-row{text-align:left}
+.u3-review-writing details{margin-top:1rem}
+.u3-question textarea:focus-visible,.u445-check input:focus-visible{outline:3px solid #2356ad;outline-offset:2px}
+.u3-question .u3-feedback:empty{display:none}
+.u3-inline-passage,.u3-paragraph{white-space:pre-line}
+@media(max-width:600px){.u445-writing{font-size:16px}.u445-assessment{padding:.75rem}}

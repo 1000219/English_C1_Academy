@@ -1,0 +1,7 @@
+/* English C1 Academy v4.38 · Solo unidades 6–12 · Interactividad fiel al libro */
+.u3-academy .u3-inline-passage{white-space:pre-line;line-height:2.35}
+.u3-academy .u3-question>span[lang="en"]{white-space:pre-line;line-height:2}
+.u3-academy .u3-question .u3-paragraph{white-space:pre-line}
+.u3-academy input.u3-answer,.u3-academy select.u3-answer{max-width:100%;min-height:2.65rem}
+.u3-academy .u3-inline-passage input.u3-answer{min-width:9.5rem;width:clamp(9.5rem,18vw,15rem)}
+@media(max-width:680px){.u3-academy .u3-inline-passage input.u3-answer{width:12rem;max-width:90%}}
